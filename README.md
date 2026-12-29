@@ -19,5 +19,4 @@ I design and ship production LLM applications, agentic workflows, and evaluation
 - Keep architectures boring, observable, and easy to delete
 - Ship small, verify with real runs, iterate quickly
 
-### Reach Out
-- Email: `ivylin2004.dev@gmail.com`
+
